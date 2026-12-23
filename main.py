@@ -11,7 +11,9 @@ getting out at 2, dog on 6 pressing Lobby with his nose, and the mop
 bucket. Winner: the mop bucket -- a specific floor, a specific object,
 nine stolen minutes, the ignored door alarm, first-person machine
 voice, and the punchline saved for the last two words (with interest).
-Runner-up: the toddler who licks the buttons.
+The ignored alarm is the machine-voice tell: only an elevator counts
+its grievances in minutes it was held open. Runner-up: the toddler
+who licks the buttons between floors 4 and 5.
 """
 import os
 import sys
